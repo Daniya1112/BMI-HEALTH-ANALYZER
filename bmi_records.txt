@@ -1,0 +1,7 @@
+dan | Age: 19 | Gender: female | BMI: 18.82 | Normal Weight
+
+roohi | Age: 40 | Gender: female | BMI: 33.98 | Obese
+daniya | Age: 19 | Gender: female | BMI: 18.82 | Normal Weight
+kulsoom | Age: 20 | Gender: female | BMI: 19.1 | Normal Weight
+kulsum | Age: 22 | Gender: female | BMI: 19.95 | Normal Weight
+saleem | Age: 50 | Gender: male | BMI: 32.32 | Obese
